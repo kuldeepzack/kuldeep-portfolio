@@ -1,12 +1,21 @@
-# React + Vite
+# Kuldeep Singh — developer portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A single-page React and Vite portfolio with a procedural SVG hero, filterable project studies, an experience timeline, and a contact form.
 
-Currently, two official plugins are available:
+## Development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Use a current Node.js LTS release.
 
-## Expanding the ESLint configuration
+```sh
+npm ci
+npm run dev
+npm run build
+npm run preview
+```
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Update projects, tags, and career details in `src/portfolio/work.js`.
+- Styling and motion live in `src/portfolio/portfolio.css`; the procedural graphic is in `src/portfolio/Orb.jsx`.
+- Replace `public/kuldeep-singh-resume.pdf` to refresh both download links. The file is publicly downloadable when deployed.
+- The contact form uses the existing Web3Forms destination and provides a direct email fallback. It displays success only after a successful provider response.
+- Vercel serves the single-page entry point for the existing section URLs. For other static hosts, configure a history fallback for those paths.
+- The animated hero and scroll reveals respect the visitor's reduced-motion preference.
